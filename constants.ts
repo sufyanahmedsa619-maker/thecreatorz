@@ -46,7 +46,6 @@ const galleries = {
     '/images/artists/1.jpg',
     '/images/artists/2.jpg',
     '/images/artists/3.jpg',
-    '/images/artists/23.jpg',
     '/images/artists/24.jpg',
     '/images/artists/25.jpg',
     '/images/artists/7.jpg',
